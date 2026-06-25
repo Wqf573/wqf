@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="七七美甲 - 7年专业美甲师，擅长手绘、日式美甲美睫。提供高品质美甲设计与服务。">
+    <meta name="keywords" content="美甲,日式美甲,手绘美甲,美甲师,七七美甲,美甲设计">
+    <meta name="author" content="七七美甲">
+
+    <!-- Open Graph / 社交分享 -->
+    <meta property="og:title" content="七七美甲 | 专业美甲设计">
+    <meta property="og:description" content="7年专业美甲师，用温柔与专业为每一位顾客打造独特的美甲艺术。">
+    <meta property="og:type" content="website">
+
+    <title>七七美甲 | 专业美甲设计</title>
+
+    <!-- ============ Google Fonts ============ -->
+    <!-- Playfair Display: 优雅衬线体，用于标题 -->
+    <!-- Inter: 现代无衬线体，用于正文 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- ============ 样式表 ============ -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================================================================ -->
+    <!-- 1. 导航栏                                                          -->
+    <!-- ================================================================ -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <!-- Logo：美甲师品牌名 -->
+            <a href="#" class="navbar__logo">
+                <span class="navbar__logo-text">七七</span>
+                <span class="navbar__logo-sub">NAIL ART</span>
+            </a>
+
+            <!-- 桌面端导航菜单 -->
+            <nav class="navbar__menu" id="navbarMenu">
+                <ul class="navbar__list">
+                    <li><a href="#gallery" class="navbar__link" data-section="gallery">作品集</a></li>
+                    <li><a href="#pricing" class="navbar__link" data-section="pricing">服务价格</a></li>
+                    <li><a href="#about" class="navbar__link" data-section="about">关于我</a></li>
+                    <li><a href="#booking" class="navbar__link navbar__link--cta" data-section="booking">预约</a></li>
+                    <li><a href="#reviews" class="navbar__link" data-section="reviews">评价</a></li>
+                </ul>
+            </nav>
+
+            <!-- 移动端汉堡菜单按钮 -->
+            <button class="navbar__toggle" id="navbarToggle" aria-label="打开菜单">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================================================================ -->
+    <!-- 2. 英雄区（首屏大标题）                                            -->
+    <!-- ================================================================ -->
+    <section class="hero" id="hero">
+        <!-- 装饰性背景光斑 -->
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+
+        <div class="container hero__inner">
+            <p class="hero__greeting">✨ 你好，我是</p>
+            <h1 class="hero__title">七七</h1>
+            <p class="hero__subtitle">
+                7年专业美甲师，以温柔之手<br>
+                为每一位顾客绘出指尖上的艺术
+            </p>
+            <div class="hero__buttons">
+                <!-- ★ 点击跳转到预约弹窗 -->
+                <a href="#booking" class="btn btn--primary hero__btn">预约美甲</a>
+                <!-- ★ 点击滚动到作品集 -->
+                <a href="#gallery" class="btn btn--outline hero__btn">查看作品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 3. 精选作品画廊                                                    -->
+    <!-- ================================================================ -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <!-- 区块标题 -->
+            <div class="section__header">
+                <span class="section__tag">GALLERY</span>
+                <h2 class="section__title">精选作品</h2>
+                <p class="section__desc">每一款都是独一无二的艺术创作</p>
+            </div>
+
+            <!-- ★ 分类筛选按钮：点击过滤作品 -->
+            <div class="gallery__filters" id="galleryFilters">
+                <button class="gallery__filter gallery__filter--active" data-filter="all">全部</button>
+                <button class="gallery__filter" data-filter="minimalist">简约风</button>
+                <button class="gallery__filter" data-filter="handpainted">手绘风</button>
+                <button class="gallery__filter" data-filter="3d">3D雕花</button>
+            </div>
+
+            <!-- ★ 作品网格：CSS Grid 自动适配列数 -->
+            <div class="gallery__grid" id="galleryGrid">
+                <!--
+                  ╔══════════════════════════════════════════╗
+                  ║  作品卡片结构说明                          ║
+                  ║  每个 .gallery__item 是一张作品卡片：       ║
+                  ║  - <img> 作品图片（src 替换为实际路径）    ║
+                  ║  - .gallery__item-name 作品名称            ║
+                  ║  - .gallery__item-tag 风格标签             ║
+                  ║  - data-category 对应筛选分类              ║
+                  ╚══════════════════════════════════════════╝
+                -->
+
+                <!-- 作品 1 — 简约风 -->
+                <div class="gallery__item" data-category="minimalist">
+                    <div class="gallery__item-img-wrap">
+                        <!-- ★★★ 替换为真实图片：将 src 改为 "images/你的图片.jpg" ★★★ -->
+            <img src="images/placeholder/work-1.svg" alt="法式裸色" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">法式裸色</h3>
+                        <span class="gallery__item-tag">简约风</span>
+                    </div>
+                </div>
+
+                <!-- 作品 2 — 手绘风 -->
+                <div class="gallery__item" data-category="handpainted">
+                    <div class="gallery__item-img-wrap">
+                        <img src="images/placeholder/work-2.svg" alt="樱花手绘" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">樱花手绘</h3>
+                        <span class="gallery__item-tag">手绘风</span>
+                    </div>
+                </div>
+
+                <!-- 作品 3 — 手绘风 -->
+                <div class="gallery__item" data-category="handpainted">
+                    <div class="gallery__item-img-wrap">
+                        <img src="images/placeholder/work-3.svg" alt="花鸟渐变" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">花鸟渐变</h3>
+                        <span class="gallery__item-tag">手绘风</span>
+                    </div>
+                </div>
+
+                <!-- 作品 4 — 3D雕花 -->
+                <div class="gallery__item" data-category="3d">
+                    <div class="gallery__item-img-wrap">
+                        <img src="images/placeholder/work-4.svg" alt="立体花朵" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">立体花朵</h3>
+                        <span class="gallery__item-tag">3D雕花</span>
+                    </div>
+                </div>
+
+                <!-- 作品 5 — 简约风 -->
+                <div class="gallery__item" data-category="minimalist">
+                    <div class="gallery__item-img-wrap">
+                        <img src="images/placeholder/work-5.svg" alt="珍珠纯白" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">珍珠纯白</h3>
+                        <span class="gallery__item-tag">简约风</span>
+                    </div>
+                </div>
+
+                <!-- 作品 6 — 3D雕花 -->
+                <div class="gallery__item" data-category="3d">
+                    <div class="gallery__item-img-wrap">
+                        <img src="images/placeholder/work-6.svg" alt="蝴蝶结雕花" class="gallery__item-img" loading="lazy">
+                        <div class="gallery__item-overlay">
+                            <span class="gallery__item-zoom">🔍 查看大图</span>
+                        </div>
+                    </div>
+                    <div class="gallery__item-info">
+                        <h3 class="gallery__item-name">蝴蝶结雕花</h3>
+                        <span class="gallery__item-tag">3D雕花</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 3.5 Lightbox 大图预览（默认隐藏，点击作品后弹出）                   -->
+    <!-- ================================================================ -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox__overlay"></div>
+        <div class="lightbox__content">
+            <button class="lightbox__close" id="lightboxClose" aria-label="关闭">✕</button>
+            <button class="lightbox__prev" id="lightboxPrev" aria-label="上一张">‹</button>
+            <button class="lightbox__next" id="lightboxNext" aria-label="下一张">›</button>
+            <div class="lightbox__img-wrap">
+                <img src="" alt="" class="lightbox__img" id="lightboxImg">
+            </div>
+            <p class="lightbox__caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ================================================================ -->
+    <!-- 4. 服务特色卡片                                                    -->
+    <!-- ================================================================ -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">SERVICES</span>
+                <h2 class="section__title">服务特色</h2>
+                <p class="section__desc">用心做好每一个细节</p>
+            </div>
+
+            <div class="services__grid">
+                <!-- 卡片 1 -->
+                <div class="service-card">
+                    <div class="service-card__icon">🎨</div>
+                    <h3 class="service-card__title">手绘美甲</h3>
+                    <p class="service-card__desc">
+                        一笔一画，纯手工绘制。花卉、动物、风景，任何你想要的图案，七七都能为你细腻呈现。
+                    </p>
+                </div>
+
+                <!-- 卡片 2 -->
+                <div class="service-card">
+                    <div class="service-card__icon">🌸</div>
+                    <h3 class="service-card__title">日式美甲美睫</h3>
+                    <p class="service-card__desc">
+                        日式精修工艺，注重甲型修整与极致细节。同时提供日式美睫服务，让美丽从指尖延伸到眼眸。
+                    </p>
+                </div>
+
+                <!-- 卡片 3 -->
+                <div class="service-card">
+                    <div class="service-card__icon">💎</div>
+                    <h3 class="service-card__title">定制设计</h3>
+                    <p class="service-card__desc">
+                        根据你的手型、肤色、场合和喜好，一对一沟通设计，打造专属于你的独一无二的美甲作品。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 5. 关于我                                                         -->
+    <!-- ================================================================ -->
+    <section class="about section" id="about">
+        <div class="container about__inner">
+            <!-- 左侧：照片占位区 -->
+            <div class="about__photo-wrap">
+                <div class="about__photo">
+                    <!--
+                      ★★★ 替换为你的照片 ★★★
+                      将照片文件命名为 about-photo.jpg 放入 images/ 文件夹
+                      建议尺寸：500×500 px 正方形照片
+                    -->
+                    <img src="images/placeholder/about-photo.svg" alt="七七" class="about__photo-img">
+                </div>
+                <!-- 装饰圈 -->
+                <div class="about__photo-ring"></div>
+            </div>
+
+            <!-- 右侧：文字介绍 -->
+            <div class="about__text">
+                <span class="section__tag">ABOUT</span>
+                <h2 class="section__title about__title">你好，我是七七</h2>
+                <p class="about__intro">
+                    从事美甲行业<strong>7年</strong>，从最初的热爱到如今的专注，
+                    每一次落笔都倾注了对美的理解与追求。
+                    我相信，美甲不只是装饰，更是心情的表达、个性的延伸。
+                </p>
+                <p class="about__intro">
+                    温柔是我的风格，专业是我的坚持。
+                    期待与你相遇，一起创造属于你的指尖故事。
+                </p>
+
+                <!-- 擅长风格标签 -->
+                <div class="about__tags">
+                    <span class="about__tag">手绘</span>
+                    <span class="about__tag">日式美甲美睫</span>
+                    <span class="about__tag">渐变</span>
+                    <span class="about__tag">3D雕花</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 6. 服务价格                                                        -->
+    <!-- ================================================================ -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">PRICING</span>
+                <h2 class="section__title">服务价格</h2>
+                <p class="section__desc">透明定价，品质如一</p>
+            </div>
+
+            <div class="pricing__grid">
+                <!-- 基础护理 -->
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">基础护理</h3>
+                        <p class="pricing-card__price">¥128<span class="pricing-card__unit">起</span></p>
+                    </div>
+                    <ul class="pricing-card__list">
+                        <li>指甲修型与打磨</li>
+                        <li>指缘护理</li>
+                        <li>单色 / 跳色甲油胶</li>
+                        <li>加固封层</li>
+                        <li>基础手部护理</li>
+                    </ul>
+                    <a href="#booking" class="btn btn--outline pricing-card__btn">预约</a>
+                </div>
+
+                <!-- 进阶款式（★ 推荐 — 突出显示）-->
+                <div class="pricing-card pricing-card--featured">
+                    <div class="pricing-card__badge">🌟 热门推荐</div>
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">进阶款式</h3>
+                        <p class="pricing-card__price">¥268<span class="pricing-card__unit">起</span></p>
+                    </div>
+                    <ul class="pricing-card__list">
+                        <li>包含基础护理全部项目</li>
+                        <li>渐变 / 猫眼 / 晕染</li>
+                        <li>法式美甲</li>
+                        <li>简约手绘图案</li>
+                        <li>施华洛世奇水钻装饰</li>
+                    </ul>
+                    <a href="#booking" class="btn btn--primary pricing-card__btn">预约</a>
+                </div>
+
+                <!-- 高端定制 -->
+                <div class="pricing-card">
+                    <div class="pricing-card__header">
+                        <h3 class="pricing-card__name">高端定制</h3>
+                        <p class="pricing-card__price">¥398<span class="pricing-card__unit">起</span></p>
+                    </div>
+                    <ul class="pricing-card__list">
+                        <li>一对一设计沟通</li>
+                        <li>复杂手绘 / 3D雕花</li>
+                        <li>日式精修工艺</li>
+                        <li>进口高端甲油胶</li>
+                        <li>作品拍摄与精修图赠送</li>
+                    </ul>
+                    <a href="#booking" class="btn btn--outline pricing-card__btn">预约</a>
+                </div>
+            </div>
+
+            <!-- 温馨提示 -->
+            <p class="pricing__note">
+                💡 以上为参考价格，实际价格根据款式复杂度和所需时间略有浮动，请以沟通确认为准。
+            </p>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 7. 客户评价                                                        -->
+    <!-- ================================================================ -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">REVIEWS</span>
+                <h2 class="section__title">客户评价</h2>
+                <p class="section__desc">她们的满意，是我最大的动力</p>
+            </div>
+
+            <!-- ★ 横向滑动容器（移动端可手指滑动） -->
+            <div class="reviews__slider" id="reviewsSlider">
+                <!-- 评价 1 -->
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">
+                        七七的手绘真的太细腻了！给我画了一朵牡丹，每个花瓣的渐变都处理得特别自然，朋友都问我在哪做的～
+                    </p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar review-card__avatar--1"></div>
+                        <div>
+                            <p class="review-card__name">小雅</p>
+                            <p class="review-card__date">2周前</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 评价 2 -->
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">
+                        第一次做日式美甲，七七修甲型特别仔细，做出来的效果干净又精致。已经推荐给闺蜜了！
+                    </p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar review-card__avatar--2"></div>
+                        <div>
+                            <p class="review-card__name">思思</p>
+                            <p class="review-card__date">1周前</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 评价 3 -->
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">
+                        来七七这里做了三年了，见证她越来越厉害。3D雕花绝了，立体的蝴蝶结超可爱，而且很牢固！
+                    </p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar review-card__avatar--3"></div>
+                        <div>
+                            <p class="review-card__name">婷婷</p>
+                            <p class="review-card__date">3天前</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 评价 4 -->
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">
+                        七七特别有耐心，沟通的时候给了很多专业建议，最后选的款式特别适合我的手型，超级满意！
+                    </p>
+                    <div class="review-card__author">
+                        <div class="review-card__avatar review-card__avatar--4"></div>
+                        <div>
+                            <p class="review-card__name">琳琳</p>
+                            <p class="review-card__date">5天前</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 8. 预约CTA                                                        -->
+    <!-- ================================================================ -->
+    <section class="cta section" id="booking">
+        <div class="container cta__inner">
+            <h2 class="cta__title">让指尖开出最美的花</h2>
+            <p class="cta__desc">
+                无论是日常通勤的简约款，还是重要场合的惊艳款<br>
+                七七都在这里，等你来约 ✨
+            </p>
+            <!-- ★ 点击弹出微信弹窗 -->
+            <button class="btn btn--primary cta__btn" id="bookingBtn">立即预约</button>
+        </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- 8.5 微信预约弹窗（默认隐藏）                                        -->
+    <!-- ================================================================ -->
+    <div class="modal" id="wechatModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__box">
+            <button class="modal__close" id="modalClose" aria-label="关闭">✕</button>
+
+            <div class="modal__content">
+                <h3 class="modal__title">📱 预约美甲</h3>
+                <p class="modal__desc">扫码或搜索微信号添加七七微信</p>
+
+                <!-- 微信二维码占位区 -->
+                <div class="modal__qr" id="modalQR">
+                    <!-- ★★★ 替换为你的微信二维码图片 ★★★ -->
+                    <!-- 将二维码截图放入 images/wechat-qr.jpg -->
+                    <img src="images/placeholder/wechat-qr.svg" alt="微信二维码" class="modal__qr-img">
+                </div>
+
+                <!-- 微信号 -->
+                <div class="modal__wechat-id">
+                    <span class="modal__wechat-label">微信号：</span>
+                    <span class="modal__wechat-number" id="wechatId">QiQi_Nail_777</span>
+                    <!-- ★★★ 点击复制微信号 ★★★ -->
+                    <button class="modal__copy-btn" id="copyWechatBtn" aria-label="复制微信号">📋 复制</button>
+                </div>
+                <p class="modal__copy-tip" id="copyTip"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ -->
+    <!-- 9. 页脚                                                           -->
+    <!-- ================================================================ -->
+    <footer class="footer" id="footer">
+        <div class="container footer__inner">
+            <!-- 品牌信息 -->
+            <div class="footer__brand">
+                <h3 class="footer__logo">七七 <span>NAIL ART</span></h3>
+                <p class="footer__desc">
+                    7年专注美甲艺术<br>温柔 · 专业 · 匠心
+                </p>
+            </div>
+
+            <!-- 快速导航 -->
+            <div class="footer__nav">
+                <h4 class="footer__heading">快速导航</h4>
+                <ul class="footer__list">
+                    <li><a href="#gallery">作品集</a></li>
+                    <li><a href="#pricing">服务价格</a></li>
+                    <li><a href="#about">关于我</a></li>
+                    <li><a href="#reviews">客户评价</a></li>
+                </ul>
+            </div>
+
+            <!-- 联系方式 -->
+            <div class="footer__contact">
+                <h4 class="footer__heading">联系方式</h4>
+                <ul class="footer__list footer__list--contact">
+                    <li>📱 微信号：QiQi_Nail_777</li>
+                    <li>📞 电话：138-0000-7777</li>
+                    <li>📍 上海市 · 静安区</li>
+                </ul>
+            </div>
+
+            <!-- 社交媒体 -->
+            <div class="footer__social">
+                <h4 class="footer__heading">关注七七</h4>
+                <div class="footer__social-icons">
+                    <!-- ★★★ 替换 href 为你的实际链接 ★★★ -->
+                    <a href="https://xhslink.com/m/5Ree5jhHQpi" class="footer__social-icon" target="_blank" rel="noopener" aria-label="小红书">
+                        📕
+                    </a>
+                    <a href="#" class="footer__social-icon" aria-label="微信">
+                        💬
+                    </a>
+                    <a href="#" class="footer__social-icon" aria-label="Instagram">
+                        📷
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部版权 -->
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2024 七七美甲 · 保留所有权利</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================================================================ -->
+    <!-- JavaScript 脚本                                                    -->
+    <!-- ================================================================ -->
+    <script src="js/main.js"></script>
+</body>
+</html>
