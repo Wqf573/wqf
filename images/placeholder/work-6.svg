@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8E7"/>
+      <stop offset="100%" style="stop-color:#FFE8C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg6)"/>
+  <text x="200" y="180" text-anchor="middle" font-family="serif" font-size="60" fill="#E0C8A0">🎀</text>
+  <text x="200" y="240" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#C0A080">蝴蝶结雕花</text>
+  <text x="200" y="270" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#D0B8A0">3D Bow</text>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#CCC">点击查看大图</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAFAFA"/>
+      <stop offset="100%" style="stop-color:#F0F0F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg5)"/>
+  <text x="200" y="180" text-anchor="middle" font-family="serif" font-size="60" fill="#D0D0D0">🪷</text>
+  <text x="200" y="240" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#A0A0A0">珍珠纯白</text>
+  <text x="200" y="270" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#B8B8B8">Pearl White</text>
+  <text x="200" y="340" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#CCC">点击查看大图</text>
+</svg>
